@@ -939,7 +939,7 @@
         <y>-0</y>
       </position>
     </application>
-    <application name="telegram-desktop" class="TelegramDesktop">
+    <application class="TelegramDesktop">
       <desktop>4</desktop>
     </application>
     <application name="Mail" class="thunderbird">
