@@ -399,7 +399,7 @@
         <!--
         <command>amixer sset Master toggle</command>
 				-->
-        <command>pactl set-sink-mute 0 toggle</command>
+        <command>pactl set-sink-mute @DEFAULT_SINK@ toggle</command>
       </action>
     </keybind>
     <keybind key="W-KP_Add">
