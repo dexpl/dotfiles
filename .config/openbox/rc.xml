@@ -450,7 +450,7 @@
     </keybind>
     <keybind key="W-n">
       <action name="execute">
-        <execute>sh -c 'notify-send -t 5000 "$(mpc -q current)"'</execute>
+        <execute>sh -c 'notify-send -t 5000 "$(mpc -f %artist%[\ \(%performer%\ Cover\)]\\n%date%\\n%album%\\n%track%.\ %title% -q current)"'</execute>
         <!--execute>sh -c 'notify-send -t 5000 "$(mpc -f '"%title%" by %artist% at "%album%" (%date%)' -q current)"'</execute-->
       </action>
     </keybind>
