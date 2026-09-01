@@ -939,12 +939,13 @@
         <y>-0</y>
       </position>
     </application>
-    <application class="TelegramDesktop" name="Telegram" title="Telegram">
-      <desktop>4</desktop>
-    </application>
     <application class="TelegramDesktop">
       <desktop>all</desktop>
 			<layer>above</layer>
+    </application>
+    <application class="TelegramDesktop" name="Telegram" title="Telegram">
+      <desktop>4</desktop>
+			<layer>normal</layer>
     </application>
     <application name="Mail" class="thunderbird">
       <desktop>2</desktop>
