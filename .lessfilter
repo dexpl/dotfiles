@@ -72,4 +72,4 @@ _handle_xls () {
 	xls2csv "${1}"
 }
 
-_handle_${1##*.} "${1}"
+[ -n "$(type -t {__handler:=_handle_${1##*.}})" ] && ${__handler} "${1}"
